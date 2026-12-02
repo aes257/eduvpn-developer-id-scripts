@@ -19,5 +19,3 @@ them where Xcode finds them, and writes their names into
 
 `docs/PREPARING_FOR_A_DEVELOPER_ID_RELEASE.md` is the upstream document with a
 section describing the script added.
-
-Licensed under the same license as eduVPN/apple (see `LICENSE`).
